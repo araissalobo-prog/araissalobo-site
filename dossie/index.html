@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dossiê Ponto Cego | Raíssa Lobo</title>
+<meta name="claude:search" content="Página de vendas do Dossiê Ponto Cego, uma análise completa de posicionamento, mercado e funil de vendas com entrega em 30 dias, sessão ao vivo e plano de caixa. Visual grafite e creme com detalhes em cobre, um dossiê confidencial ilustrado com o ponto cego marcado, sumário em dez capítulos e uma parede de possíveis pontos cegos. Landing page de serviço com oferta de lançamento e garantia.">
+<meta name="description" content="Se você trabalha muito e não vende o quanto deveria, tem alguma coisa no seu negócio que você não está vendo. Em 30 dias eu te entrego o seu Dossiê Ponto Cego.">
+<meta property="og:title" content="Dossiê Ponto Cego | Raíssa Lobo">
+<meta property="og:description" content="Se você trabalha muito e não vende o quanto deveria, tem alguma coisa no seu negócio que você não está vendo.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://araissalobo.com.br/dossie/capa.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--grafite:#1d1a18;--creme:#efe7da;--creme2:#e6dccb;--papel:#f7f2e9;--vinho:#4a1b26;--cobre:#b3693f;--cobre2:#d29a73;--suave:rgba(239,231,218,.74);--tinta:#26211e;--tinta2:#5d544d;--linha:rgba(29,26,24,.15)}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{font:17px/1.62 'Inter',system-ui,sans-serif;background:var(--creme);color:var(--tinta);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{max-width:100%;display:block}
+.wrap{max-width:1140px;margin:0 auto;padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:max(22px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(64px,9vw,116px)}
+h1,h2,.big,.t{font-family:'Bricolage Grotesque','Arial Black',sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.5px;text-wrap:balance}
+h1{font-size:clamp(36px,6.2vw,64px)}
+h2{font-size:clamp(30px,4.6vw,48px)}
+.col{max-width:700px}
+.col p+p{margin-top:18px}
+.lead{font-size:clamp(18px,2.2vw,21px)}
+.rotulo{font-size:14px;font-weight:600;color:var(--cobre);margin-bottom:14px}
+.escuro{background:var(--grafite);color:var(--creme);background-image:radial-gradient(circle at 100% 100%,rgba(74,27,38,.95) 0,rgba(74,27,38,0) 55%)}
+.escuro .rotulo{color:var(--cobre2)}
+.faixa{background:var(--creme2)}
+.vinil{position:relative;overflow:hidden}
+.vinil::after{content:"";position:absolute;right:-180px;bottom:-180px;width:460px;height:460px;border-radius:50%;background:repeating-radial-gradient(circle,rgba(239,231,218,.07) 0 1px,transparent 1px 9px);pointer-events:none}
+.vinil>*{position:relative;z-index:1}
+.nota{font-size:13px;color:var(--tinta2);margin-top:10px}
+.escuro .nota{color:rgba(239,231,218,.55)}
+
+/* topo */
+.hero{padding-block:clamp(48px,7vw,96px)}
+.hero .grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(30px,5vw,70px);align-items:center}
+.marca{font-size:14px;font-weight:600;color:var(--cobre2);margin-bottom:28px}
+.marca b{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:18px;color:var(--creme);margin-right:10px}
+.kicker{font-size:clamp(19px,2.4vw,24px);color:var(--suave);margin-bottom:14px;line-height:1.35}
+.hero p.sub{margin-top:26px;max-width:32em;color:var(--suave)}
+.desce{display:inline-flex;align-items:center;gap:10px;margin-top:32px;color:var(--cobre2);font-weight:600;text-decoration:none}
+.desce::after{content:"↓";font-size:20px}
+
+/* o dossiê desenhado */
+.doc{position:relative;max-width:460px;margin-inline:auto;width:100%}
+.folha{background:var(--papel);color:var(--tinta);border-radius:6px;padding:26px 24px 24px;position:relative;box-shadow:0 30px 60px -24px rgba(0,0,0,.7);transform:rotate(-2deg)}
+.folha.tras{position:absolute;inset:14px -12px -14px 12px;transform:rotate(3deg);background:#ddd2c0;box-shadow:none;padding:0}
+.aba{position:absolute;top:-16px;left:22px;background:var(--cobre);color:#fff;font-size:12px;font-weight:700;padding:4px 12px;border-radius:5px 5px 0 0}
+.folha .t{font-size:24px;color:var(--grafite)}
+.folha .meta{font-size:12px;color:var(--tinta2);margin:4px 0 16px;border-bottom:1px solid var(--linha);padding-bottom:12px}
+.ln{height:8px;border-radius:4px;background:rgba(29,26,24,.12);margin:9px 0}
+.funil{margin:16px 0 6px}
+.funil div{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--tinta2);margin:6px 0}
+.funil i{display:block;height:16px;border-radius:3px;background:#8b817a}
+.funil b{color:var(--tinta);font-weight:700;margin-left:auto}
+.funil .perde i{background:var(--cobre)}
+.marcado{position:relative;margin-top:16px;background:rgba(179,105,63,.14);border-left:3px solid var(--cobre);padding:10px 12px;font-size:13.5px;line-height:1.4;font-weight:600}
+.marcado small{display:block;font-weight:500;color:var(--tinta2);margin-top:4px;font-size:12px}
+.funil .perde{outline:3px solid var(--cobre);outline-offset:5px;border-radius:30px;transform:rotate(-1.5deg)}
+.selo-conf{position:absolute;right:18px;top:20px;border:2px solid var(--vinho);color:var(--vinho);font-size:11px;font-weight:700;padding:3px 8px;border-radius:4px;transform:rotate(8deg);opacity:.8}
+.legenda{font-size:13px;color:rgba(239,231,218,.55);text-align:center;margin-top:26px}
+
+/* parede de pontos cegos */
+.parede{display:flex;flex-wrap:wrap;gap:10px;margin-top:38px}
+.parede span{background:var(--creme);border:1px solid rgba(29,26,24,.18);border-radius:999px;padding:9px 16px;font-size:15px;color:var(--tinta2)}
+.parede span.seu{background:var(--grafite);color:var(--creme);border-color:var(--grafite);font-weight:600}
+.parede span.seu::before{content:"";display:inline-block;width:10px;height:10px;background:var(--cobre);border-radius:2px;transform:rotate(14deg);margin-right:9px}
+.frase{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(22px,3vw,30px);line-height:1.2;margin-top:48px;max-width:30em;padding-left:22px;border-left:3px solid var(--cobre);color:var(--vinho)}
+
+/* casos */
+.caso{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(30px,5vw,70px);align-items:start;margin-top:48px;padding-top:44px;border-top:1px solid rgba(239,231,218,.18)}
+.caso p{color:var(--suave)}
+.quem{font-size:14px;font-weight:600;color:var(--cobre2)!important;margin-bottom:10px}
+.quem a{color:var(--cobre2)}
+.tc{font-family:'Bricolage Grotesque','Arial Black',sans-serif;font-weight:800;font-size:clamp(24px,3vw,32px);line-height:1.1;text-wrap:balance}
+.resultado{display:flex;align-items:center;gap:18px;margin-top:22px;flex-wrap:wrap}
+.resultado span:last-child{max-width:20em;color:var(--creme);font-weight:500}
+.numeros{display:flex;gap:30px;flex-wrap:wrap;margin:24px 0}
+.numeros span{display:block}
+.numeros span+span{color:var(--suave);font-size:15px;margin-top:4px}
+.numeros .big{font-size:clamp(44px,6vw,64px)}
+.zap{background:#0b141a;border-radius:18px;overflow:hidden;box-shadow:0 24px 50px -24px rgba(0,0,0,.8);max-width:380px;width:100%}
+.zap-topo{background:#202c33;display:flex;align-items:center;gap:12px;padding:12px 16px}
+.zap-topo b{display:block;font-size:15px;color:#e9edef}
+.zap-topo small{font-size:12px;color:#8696a0}
+.av{width:36px;height:36px;border-radius:50%;background:#6a7175;flex:none}
+.zap-corpo{padding:14px 12px 18px;background:#0b141a}
+.zap .dia{text-align:center;font-size:11.5px;color:#8696a0!important;margin:10px 0 8px}
+.zap .msg{background:#202c33;color:#e9edef!important;font-size:15px;line-height:1.4;padding:7px 10px 18px;border-radius:0 9px 9px 9px;margin:5px 40px 5px 0;position:relative;width:fit-content;max-width:88%}
+.zap .msg.eu{background:#005c4b;margin:5px 0 5px auto;border-radius:9px 0 9px 9px}
+.zap .msg i{position:absolute;right:8px;bottom:3px;font-style:normal;font-size:10.5px;color:#8696a0}
+.zap .msg.eu i{color:#9fc9bf}
+.zap.mini{margin-top:6px}
+.video{margin:0;max-width:340px;width:100%}
+.video video{width:100%;height:auto;aspect-ratio:9/16;border-radius:16px;background:#000;display:block;box-shadow:0 24px 50px -24px rgba(0,0,0,.8)}
+.video figcaption{margin-top:16px;font-size:17px;line-height:1.45;color:var(--creme)}
+.video figcaption span{display:block;margin-top:6px;font-size:14px;color:var(--cobre2);font-weight:600}
+.formacao{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:26px}
+.formacao li{background:var(--grafite);color:var(--suave);border-radius:8px;padding:14px 16px;font-size:14px;line-height:1.35}
+.formacao b{display:block;color:var(--creme);font-size:16px;margin-bottom:2px}
+.formacao b:only-child{margin:0}
+.pagina{background:var(--papel);color:var(--tinta);border-radius:8px;padding:34px 24px 24px;position:relative;transform:rotate(-1deg);box-shadow:0 24px 50px -24px rgba(0,0,0,.8);margin-top:14px}
+.pagina .aba{top:-14px}
+.pg-t{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;color:var(--grafite)!important;border-bottom:2px solid var(--grafite);padding-bottom:8px;margin-bottom:6px}
+.pg-l{color:var(--tinta)!important;font-size:15px;line-height:1.45;padding:10px 0;border-bottom:1px solid var(--linha)}
+.pg-l b{display:block;font-size:12px;color:var(--cobre);margin-bottom:2px}
+.pg-l s{color:var(--tinta2)}
+.marca-c{background:rgba(179,105,63,.14);border-left:3px solid var(--cobre);padding-left:10px;border-bottom:0;margin-top:6px}
+/* o que muda */
+.muda{margin-top:44px;background:var(--grafite);color:var(--creme);border-radius:12px;padding:clamp(24px,4vw,44px);background-image:radial-gradient(circle at 100% 100%,rgba(74,27,38,.9) 0,rgba(74,27,38,0) 60%)}
+.muda ul{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 40px;margin-top:26px}
+.muda li{padding-left:26px;position:relative;color:var(--suave);font-size:16px}
+.muda li::before{content:"";position:absolute;left:0;top:8px;width:12px;height:12px;background:var(--cobre);border-radius:2px;transform:rotate(14deg)}
+.muda li b{display:block;color:var(--creme);font-size:18px;margin-bottom:4px}
+.entrega{margin-top:30px;padding-top:20px;border-top:1px solid rgba(239,231,218,.18);color:var(--cobre2);font-weight:600}
+/* preço */
+.ancora{font-size:15px;color:var(--tinta2);font-weight:600}
+.cheio{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(30px,4vw,40px);color:var(--tinta2);line-height:1.1}
+.cheio s{text-decoration-thickness:3px;text-decoration-color:var(--cobre)}
+.economia{display:inline-block;margin-top:14px;background:var(--vinho);color:var(--creme);font-weight:600;font-size:15px;padding:6px 12px;border-radius:6px}
+/* caso antigo */
+.antes{background:rgba(239,231,218,.06);border:1px solid rgba(239,231,218,.18);border-radius:12px;padding:24px}
+.antes .bolha{background:#2c2724;border-radius:4px 14px 14px 14px;padding:12px 16px;font-size:17px;margin-top:10px;display:inline-block}
+.antes .bolha.dela{background:#2c2724}
+.mudou{margin-top:20px;list-style:none}
+.mudou li{padding:12px 0 12px 28px;border-top:1px solid rgba(239,231,218,.14);position:relative;color:var(--suave);font-size:16px}
+.mudou li::before{content:"";position:absolute;left:2px;top:20px;width:10px;height:10px;background:var(--cobre);border-radius:2px;transform:rotate(14deg)}
+.depois{display:flex;flex-direction:column;gap:18px}
+.big{font-size:clamp(64px,11vw,118px);color:var(--cobre2);letter-spacing:-2px}
+.big+span{color:var(--suave)}
+.trecho{background:var(--papel);color:var(--tinta);border-radius:8px;padding:18px 20px;font-size:15px;line-height:1.5;transform:rotate(-1deg)}
+.trecho em{display:block;font-style:normal;font-size:12px;font-weight:700;color:var(--cobre);margin-bottom:6px}
+.trecho s{color:var(--tinta2)}
+.trecho strong{color:var(--vinho)}
+.print{border:2px dashed rgba(239,231,218,.35);border-radius:22px;padding:26px 20px;text-align:center;color:rgba(239,231,218,.6);font-size:14px;max-width:300px}
+
+/* sumário do dossiê */
+.sumario{margin-top:44px;background:var(--papel);border-radius:10px;padding:clamp(22px,4vw,44px);box-shadow:0 24px 50px -30px rgba(29,26,24,.55);position:relative}
+.sumario .topo{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:2px solid var(--grafite);padding-bottom:14px;margin-bottom:8px;flex-wrap:wrap}
+.sumario .topo .t{font-size:clamp(22px,3vw,30px)}
+.sumario .topo span{font-size:13px;font-weight:700;color:var(--vinho)}
+.cap{display:grid;grid-template-columns:54px minmax(0,1fr);gap:14px;padding:16px 0;border-bottom:1px solid var(--linha);list-style:none}
+.cap .n{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;color:var(--cobre);font-size:22px}
+.cap strong{display:block;font-size:18px;line-height:1.3;margin-bottom:4px}
+.cap span{color:var(--tinta2);font-size:15.5px}
+.cap.forte{background:linear-gradient(90deg,rgba(179,105,63,.13),transparent);margin-inline:-14px;padding-inline:14px;border-radius:6px}
+.cols{columns:2;column-gap:44px}
+.cols li{break-inside:avoid}
+.extra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:30px;list-style:none}
+.extra li{background:var(--grafite);color:var(--creme);border-radius:10px;padding:20px}
+.extra strong{display:block;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:20px;line-height:1.15;margin-bottom:6px;color:var(--cobre2)}
+.extra span{font-size:15px;color:var(--suave)}
+
+/* oferta */
+.oferta .grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,5vw,64px);align-items:start;margin-top:36px}
+.lista{list-style:none}
+.lista li{padding:15px 0 15px 34px;border-bottom:1px solid rgba(239,231,218,.16);position:relative}
+.lista li::before{content:"";position:absolute;left:4px;top:22px;width:12px;height:12px;background:var(--cobre);transform:rotate(12deg);border-radius:2px}
+.preco{background:var(--creme);color:var(--tinta);border-radius:12px;padding:30px 28px}
+.de{color:var(--tinta2);font-size:16px}
+.de s{text-decoration-thickness:2px}
+.por{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(48px,7vw,66px);line-height:1;color:var(--vinho);margin:6px 0 8px}
+.cond{font-size:16px;color:var(--tinta2)}
+.cupom{margin-top:18px;border:2px dashed var(--cobre);border-radius:8px;padding:12px 14px;font-size:16px;color:var(--tinta)}
+.cupom b{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;letter-spacing:.06em;color:var(--vinho)}
+.cupom span{display:block;font-size:13px;opacity:.8;margin-top:4px}
+.vagas{margin-top:16px;font-weight:600;font-size:16px;color:var(--cobre)}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:600;font-size:17px;padding:18px 24px;border-radius:6px;margin-top:22px;background:var(--vinho);color:var(--creme);transition:background .15s,transform .15s}
+.btn:hover{background:#5d2330;transform:translateY(-1px)}
+.btn:focus-visible,.desce:focus-visible,summary:focus-visible{outline:3px solid var(--cobre2);outline-offset:3px}
+.btn.claro{background:var(--creme);color:var(--grafite);display:inline-block;padding-inline:34px}
+.btn.claro:hover{background:#fff}
+.garantia{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center;margin-top:28px;border:1px solid rgba(239,231,218,.25);border-radius:12px;padding:22px}
+.carimbo{width:110px;height:110px;border-radius:50%;border:3px solid var(--cobre2);display:grid;place-items:center;text-align:center;transform:rotate(-12deg);color:var(--cobre2);font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:15px;line-height:1.1;box-shadow:inset 0 0 0 5px var(--grafite),inset 0 0 0 6px var(--cobre2)}
+.garantia p{color:var(--suave);font-size:16px}
+.garantia p strong{color:var(--creme);display:block;font-size:18px;margin-bottom:6px;line-height:1.35}
+
+/* quem */
+.sobre{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,64px);align-items:center}
+.sobre img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;border-radius:10px}
+.sobre p+p{margin-top:16px}
+.selo{margin-top:24px;display:inline-block;background:var(--grafite);color:var(--creme);padding:12px 16px;border-radius:8px;font-size:15px}
+.selo b{color:var(--cobre2)}
+
+/* dúvidas */
+details{border-top:1px solid var(--linha);padding-block:20px}
+details:last-of-type{border-bottom:1px solid var(--linha)}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px;font-size:18px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--cobre);font-size:24px;line-height:1}
+details[open] summary::after{content:"−"}
+details p,details ul{margin-top:12px;color:var(--tinta2);max-width:42em}
+details ul{padding-left:20px}
+details li+li{margin-top:6px}
+
+/* fecho */
+.fecho h2{max-width:13em}
+.fecho p{margin-top:22px;max-width:34em;color:var(--suave)}
+.fecho .btn{margin-top:30px}
+footer{background:var(--grafite);color:var(--suave);padding-block:30px 100px;font-size:14px;border-top:1px solid rgba(239,231,218,.1)}
+footer a{color:var(--cobre2)}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:5;background:rgba(29,26,24,.96);color:var(--creme);padding:12px max(16px,env(safe-area-inset-left,0px)) calc(12px + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;align-items:center;gap:14px;transform:translateY(110%);transition:transform .25s}
+.barra.on{transform:none}
+.barra span{font-size:15px}
+.barra span b{font-family:'Bricolage Grotesque',sans-serif;font-weight:800}
+.barra a{flex:none;background:var(--cobre);color:#fff;text-decoration:none;font-weight:600;padding:12px 18px;border-radius:6px;font-size:15px}
+
+@media (max-width:860px){
+ body{font-size:16.5px}
+ .hero .grid,.caso,.sobre,.oferta .grid{grid-template-columns:minmax(0,1fr)}
+ .muda ul{grid-template-columns:minmax(0,1fr)}
+ .zap,.video{margin-inline:auto}
+ .doc{max-width:380px}
+ .cols{columns:1}
+ .extra{grid-template-columns:minmax(0,1fr)}
+ .btn.claro{display:block}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.barra{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero escuro vinil">
+ <div class="wrap grid">
+  <div>
+   <div class="marca"><b>Dossiê Ponto Cego</b> por Raíssa Lobo</div>
+   <p class="kicker">Se você trabalha muito e não vende o quanto deveria,</p>
+   <h1>tem alguma coisa no seu negócio que você não está vendo</h1>
+   <p class="sub">Eu investigo cada parte do seu negócio, o seu mercado, os seus concorrentes, o seu cliente e o seu funil de vendas, pra descobrir o que está travando o seu faturamento. Tudo baseado em dados, nada de achismo.</p>
+   <a class="desce" href="#tentou">Continue lendo</a>
+  </div>
+  <div>
+   <div class="doc" aria-label="Ilustração de uma página do dossiê, com o funil de vendas e o ponto onde as vendas se perdem marcado em cobre">
+    <div class="folha tras"></div>
+    <div class="folha">
+     <span class="aba">Capítulo VIII</span>
+     <span class="selo-conf">Confidencial</span>
+     <p class="t">Os seus pontos cegos</p>
+     <p class="meta">Dossiê Ponto Cego · leitura de bastidor</p>
+     <div class="funil">
+      <div><i style="width:78%"></i><b>1.200 visitas</b></div>
+      <div><i style="width:52%"></i><b>310 cliques</b></div>
+      <div class="perde"><i style="width:34%"></i><b>42 conversas</b></div>
+      <div><i style="width:6%"></i><b>3 vendas</b></div>
+     </div>
+     <div class="marcado">Ponto cego 3: a conversa termina no preço, antes de ele entender o valor
+      <small>Nos seus dados: 31 das 42 conversas param depois que o valor é enviado</small></div>
+     <div class="ln" style="width:92%;margin-top:16px"></div>
+     <div class="ln" style="width:74%"></div>
+    </div>
+   </div>
+   <p class="legenda">Exemplo ilustrativo de uma página do dossiê</p>
+  </div>
+ </div>
+</header>
+
+<section id="tentou">
+ <div class="wrap col">
+  <h2>Você já tentou de tudo</h2>
+  <p class="lead" style="margin-top:26px">Mudou o conteúdo, trocou a oferta, investiu em tráfego, contratou gente, fez curso, e mesmo assim o faturamento não acompanha o tanto que você se esforça.</p>
+  <p>Chegou num ponto em que cada nova promessa que você constrói te dá mais desconfiança do que vontade de fazer, porque parece que nada se encaixa. E com toda razão.</p>
+  <p>E esforço eu sei que você tem de sobra, tanto que chegou até aqui. Só que tem alguma coisa travando o seu negócio que você, de onde está, não está conseguindo ver.</p>
+ </div>
+</section>
+
+<section class="faixa">
+ <div class="wrap">
+  <div class="col">
+   <h2>E o seu ponto cego pode estar em qualquer lugar</h2>
+   <p class="lead" style="margin-top:24px">Pode ser uma crença que você absorveu do seu mercado e tomou como verdade, um ponto do seu funil onde as vendas se perdem e que pra você parece uma coisa normal, a sua comunicação soando igual à de todo mundo, ou alguma coisa que nunca passou pela sua cabeça.</p>
+  </div>
+  <div class="parede" aria-label="Exemplos de pontos cegos">
+   <span>"No meu mercado ninguém paga por isso"</span>
+   <span>Uma promessa igual à do concorrente</span>
+   <span>Um preço cobrado com medo</span>
+   <span>Uma oferta que ninguém entende de primeira</span>
+   <span>Seguidor que curte e nunca compra</span>
+   <span>Conteúdo que atrai quem não pode pagar</span>
+   <span>Uma bio que não diz o que você vende</span>
+   <span>Lead que some depois do preço</span>
+   <span>Follow-up que nunca acontece</span>
+   <span>Uma página que fala de você e não do cliente</span>
+   <span>Tráfego indo pro público errado</span>
+   <span>Um produto que não leva ao próximo</span>
+   <span>Depender de um lançamento pra pagar o ano</span>
+   <span>Copiar quem está grande sem perceber</span>
+   <span>A conversa de venda que não fecha</span>
+   <span class="seu">O seu ponto cego está onde você não está conseguindo ver</span>
+  </div>
+  <p class="frase">Enquanto esse ponto cego continuar onde está, qualquer estratégia nova que você construir vai travar no mesmo lugar, e o modelo de negócio que você tem hoje não vai se sustentar a longo prazo</p>
+ </div>
+</section>
+
+<section class="escuro vinil" id="casos">
+ <div class="wrap">
+  <div class="rotulo">Casos reais</div>
+  <h2 style="max-width:17em">O que acontece quando alguém enxerga o que você não está vendo</h2>
+
+  <article class="caso">
+   <div>
+    <p class="quem">Advogada de imigração para os EUA</p>
+    <h3 class="tc">O ponto cego dela era uma frase que o mercado inteiro repetia</h3>
+    <p style="margin-top:18px">Eu tive uma cliente, advogada de imigração, que tinha certeza de que ninguém pagaria pela consultoria dela, porque a maioria dos concorrentes não cobrava. Ela acreditava numa falácia que o mercado dela vivia repetindo.</p>
+    <ul class="mudou">
+     <li>A gente analisou o que os concorrentes entregavam, quais cobravam, quais não cobravam e por quê</li>
+     <li>Ficou óbvio que dava pra cobrar, e muito</li>
+     <li>E o ponto cego apareceu: ela tinha absorvido uma crença do mercado como se fosse verdade</li>
+    </ul>
+    <div class="resultado"><span class="big">R$ 500</span><span>Com o ponto cego à vista, o posicionamento dela foi construído em cima dos dados do mercado, dela e do negócio, e ela passou a vender as consultorias a partir de R$ 500</span></div>
+   </div>
+   <div class="pagina" aria-label="Trecho real do diagnóstico entregue a ela">
+    <span class="aba">Trecho real do diagnóstico dela</span>
+    <p class="pg-t">Causa-raiz</p>
+    <p class="pg-l"><b>Sintoma</b>Leads qualificados chegam, mas não convertem.</p>
+    <p class="pg-l"><b>Causa</b>A proposta de valor está ancorada na burocracia do visto, e não na transformação de vida que o processo representa.</p>
+    <p class="pg-l"><b>Ponto de alerta</b>O posicionamento está difuso entre o jurídico tradicional e o mentorado estratégico, e isso dificulta o encaixe imediato do lead com a proposta.</p>
+    <p class="pg-l marca-c"><b>Caminho</b>Substituir <s>"Eu faço seu visto"</s> por "Eu preparo sua carreira para os EUA".</p>
+   </div>
+  </article>
+
+  <article class="caso">
+   <div>
+    <p class="quem">Carine Sáenz · advogada de imigração na Espanha · <a href="https://www.instagram.com/carinesaenz/" rel="noopener">@carinesaenz</a></p>
+    <h3 class="tc">Um lançamento semente, de uma aula só</h3>
+    <p style="margin-top:18px">Antes de investir um real em tráfego, eu investiguei quem é a Carine, quem é o cliente dela e o que o mercado dela já falava. O ponto cego estava ali: ninguém estava entendendo a pessoa que migra, e a comunicação dela não falava com essa pessoa. Quando isso ficou claro, o lançamento foi construído em cima disso.</p>
+    <div class="numeros"><div><span class="big">R$ 5 mil</span><span>investidos em tráfego</span></div><div><span class="big">R$ 37 mil</span><span>em vendas</span></div></div>
+    <div class="zap mini" aria-label="Mensagens reais da Carine no WhatsApp">
+     <div class="zap-topo"><span class="av"></span><div><b>Carine Sáenz</b><small>durante um lançamento, agosto de 2025</small></div></div>
+     <div class="zap-corpo">
+      <p class="msg">Raissa do céu<i>22:00</i></p>
+      <p class="msg">Vamos vender<br>Quero essa galera aí<i>22:00</i></p>
+      <p class="dia">no dia seguinte</p>
+      <p class="msg">Vendemos mais uma<i>09:12</i></p>
+      <p class="msg">Eita quando vamos parar de contar<i>09:13</i></p>
+      <p class="msg">Ai como eu quero vender mais 50<i>09:20</i></p>
+     </div>
+    </div>
+   </div>
+   <figure class="video">
+    <video src="carine-depoimento.mp4#t=0.8" controls playsinline preload="metadata" width="360" height="640"></video>
+    <figcaption>"Você fez uma pesquisa rebuscada, não foi a ermo. Foi essa estratégia profunda de pesquisa que trouxe pro negócio."<span>Carine Sáenz</span></figcaption>
+   </figure>
+  </article>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="col">
+   <div class="rotulo">O que você recebe</div>
+   <h2>Um dossiê com tudo o que está acontecendo nos bastidores do seu negócio</h2>
+   <p class="lead" style="margin-top:24px">O meu trabalho é exatamente esse: ler os bastidores do seu negócio, como você se comunica, como o seu cliente se comporta e como o seu funil está andando, se ele conversa com tudo isso, até chegar no padrão que está de fato travando o seu posicionamento.</p>
+  </div>
+  <div class="sumario">
+   <div class="topo"><p class="t">Dossiê Ponto Cego · o que é diagnosticado</p><span>Confidencial · só seu</span></div>
+   <ol class="cols">
+    <li class="cap"><span class="n">I</span><div><strong>O seu negócio hoje</strong><span>Modelo, produtos, de onde vem a receita, o momento e onde você quer chegar no curto, médio e longo prazo.</span></div></li>
+    <li class="cap"><span class="n">II</span><div><strong>Quem compra de você</strong><span>O seu cliente ideal, as dores que ele não fala, o que trava a decisão e o caminho que ele faz até comprar.</span></div></li>
+    <li class="cap"><span class="n">III</span><div><strong>A sua presença e os seus canais</strong><span>O que cada canal está entregando, o que o seu conteúdo diz e se tudo conversa entre si.</span></div></li>
+    <li class="cap"><span class="n">IV</span><div><strong>A sua comunicação</strong><span>Promessa, tom de voz e identidade: se você soa como você ou como todo mundo do seu mercado.</span></div></li>
+    <li class="cap"><span class="n">V</span><div><strong>O seu posicionamento</strong><span>Como o mercado te enxerga hoje, se isso bate com o que você quer vender e se o seu diferencial está aparecendo.</span></div></li>
+    <li class="cap"><span class="n">VI</span><div><strong>O seu mercado e os seus concorrentes</strong><span>Diretos, indiretos e substitutos, o que cobram, o que entregam, quem é forte e por quê, e o espaço que ninguém ocupa.</span></div></li>
+    <li class="cap"><span class="n">VII</span><div><strong>O seu funil e os seus números</strong><span>Cada etapa, do primeiro contato à venda, lida nos seus dados e nas suas conversas, até achar onde as vendas se perdem.</span></div></li>
+    <li class="cap forte"><span class="n">VIII</span><div><strong>Os seus pontos cegos</strong><span>Cada um explicado, com os dados que mostram onde ele está no seu negócio.</span></div></li>
+    <li class="cap"><span class="n">IX</span><div><strong>Por que o modelo atual não se sustenta</strong><span>Os riscos, os pontos de alerta e o que acontece se nada mudar.</span></div></li>
+    <li class="cap forte"><span class="n">X</span><div><strong>O caminho pra destravar e o seu plano de caixa</strong><span>O que ajustar primeiro, pra qual direção seguir e o passo a passo dos próximos 30 dias pra colocar dinheiro no seu caixa sem depender de seguidor, de curtida ou de mais uma estratégia da moda.</span></div></li>
+   </ol>
+  </div>
+  <div class="muda">
+   <h3 class="tc">O que muda quando você enxerga o seu ponto cego</h3>
+   <ul>
+    <li><b>Você para de tentar no escuro.</b> Sabe exatamente o que trava o seu faturamento e por onde começar, sem precisar adivinhar qual vai ser a próxima estratégia.</li>
+    <li><b>Cada real passa a ter direção.</b> Tráfego, conteúdo, contratação e lançamento deixam de ser aposta, porque você sabe onde colocar o seu dinheiro e onde parar de colocar.</li>
+    <li><b>Você sai com o plano de caixa na mão.</b> As ações dos próximos 30 dias já vêm em ordem, pensadas pro seu negócio, e não pro negócio de outra pessoa.</li>
+    <li><b>Você decide do seu jeito.</b> O dossiê é seu, por escrito, pra você consultar e voltar nele sempre que precisar tomar uma decisão.</li>
+   </ul>
+   <p class="entrega">Tudo isso é entregue numa sessão ao vivo de 90 minutos comigo, em até 30 dias depois que você me envia o seu material.</p>
+  </div>
+ </div>
+</section>
+
+<section class="oferta escuro vinil" id="oferta">
+ <div class="wrap">
+  <div class="rotulo">Dossiê Ponto Cego</div>
+  <h2>Tudo o que você recebe</h2>
+  <div class="grid">
+   <div>
+    <ul class="lista">
+     <li>Diagnóstico completo do seu negócio: posicionamento, comunicação, cliente, mercado, concorrentes e funil de vendas, investigados pra encontrar o que está travando o seu faturamento</li>
+     <li>O seu Dossiê Ponto Cego por escrito, em dez capítulos, com cada ponto cego explicado e mostrado nos seus dados</li>
+     <li>O que está errado em cada ponto e o melhor caminho pra corrigir, em ordem de prioridade</li>
+     <li>Plano prático de caixa pros próximos 30 dias, com o passo a passo do que fazer</li>
+     <li>Sessão ao vivo de 90 minutos comigo, gravada pra você rever quando quiser</li>
+    </ul>
+    <div class="garantia">
+     <div class="carimbo">Garantia<br>Ponto Cego</div>
+     <p><strong>Se o seu dossiê não trouxer pelo menos um ponto cego que não estava na lista que você escreveu no questionário, eu devolvo o seu dinheiro.</strong>As regras estão nas dúvidas, mais abaixo.</p>
+    </div>
+   </div>
+   <div class="preco">
+    <p class="ancora">Valor do Dossiê Ponto Cego</p>
+    <p class="cheio"><s>R$ 3.997</s></p>
+    <p class="ancora" style="margin-top:18px">Valor de lançamento, só para as 10 primeiras vagas</p>
+    <p class="por">R$ 1.297</p>
+    <p class="cond">à vista ou em até 12x no cartão</p>
+    <p class="economia">Você economiza R$ 2.700</p>
+    <p class="cupom">Use o cupom <b>PONTOCEGO</b> no checkout<span>Vale só para as 10 primeiras. Pelo botão abaixo, ele já entra aplicado.</span></p>
+    <p class="vagas">Quando as 10 vagas acabarem, o dossiê volta pra R$ 3.997</p>
+    <a class="btn cta" href="#oferta">Quero o meu Dossiê Ponto Cego</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="faixa">
+ <div class="wrap sobre">
+  <img src="/raissa.jpg" alt="Raíssa Lobo, sentada numa poltrona, com uma caneca preta na mão" width="1024" height="1280" loading="lazy">
+  <div>
+   <div class="rotulo">Quem lê o seu negócio</div>
+   <h2>Eu já tive o meu ponto cego</h2>
+   <p class="lead" style="margin-top:22px">Eu sei como é trabalhar muito e não ver o dinheiro acompanhar, porque eu vivi isso.</p>
+   <p>Comecei vendendo na Vivo e depois fui pra uma agência de publicidade, onde cheguei à liderança de atendimento. Foram anos vendo de perto o que o cliente faz quando duas marcas dizem a mesma coisa: ele compara e escolhe pelo preço.</p>
+   <p>Em 2021 abri a minha própria agência e tive clientes que ficaram comigo quatro, cinco anos. Mesmo assim, em 2024, eu olhei pra tudo aquilo e percebi que não tinha um negócio. Eu tinha virado CLT dos meus clientes, só que PJ. E ainda tinha passado tanto tempo ouvindo guru que quase esqueci o que eu mesma sabia.</p>
+   <p>Esse era o meu ponto cego, e eu só enxerguei quando olhei pro meu negócio de fora. Foi ali que eu mudei tudo, virei estrategista e, em 2025, sócia da Artha. Hoje é isso que eu faço: enxergo o que você, de onde está, não consegue ver, e te mostro o caminho pra sair dali.</p>
+   <ul class="formacao">
+    <li><b>Publicitária</b>Graduada em Publicidade e Propaganda</li>
+    <li><b>Pós-graduada em Marketing Digital</b></li>
+    <li><b>Pós-graduada em Comportamento de Consumo Digital</b></li>
+    <li><b>Mais de 8 anos</b>nos bastidores do marketing de quem vive do que sabe</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap col">
+  <h2>Dúvidas</h2>
+  <div style="margin-top:28px">
+   <details><summary>Pra quem é o Dossiê Ponto Cego?</summary><p>Pra quem vive do que sabe, já tentou várias estratégias e sente que trabalha muito pra vender menos do que deveria.</p></details>
+   <details><summary>Quando começam a contar os 30 dias?</summary><p>A partir do dia em que você me entrega todo o material do questionário. Enquanto falta alguma coisa, o prazo não corre.</p></details>
+   <details><summary>O que eu preciso enviar?</summary><p>Logo depois da compra você recebe um questionário sobre o seu negócio. Ele pede o seu perfil, os seus conteúdos, a sua página, a sua oferta, os seus números de venda e algumas conversas com leads, e mostra tudo o que anexar.</p></details>
+   <details><summary>Tem reunião antes?</summary><p>Não. Você só responde ao questionário. O nosso encontro é a sessão de entrega, de 90 minutos, ao vivo.</p></details>
+   <details><summary>Como funciona a garantia?</summary>
+    <p>No questionário você responde a uma pergunta obrigatória: liste tudo o que você acredita que está travando o seu negócio hoje e o que você já sabe que precisa corrigir. Ponto cego é tudo o que aparece no seu dossiê e não estava nessa lista. Se não tiver nenhum, eu devolvo o seu dinheiro. Pra garantia valer:</p>
+    <ul>
+     <li>cada ponto cego vem no dossiê mostrado nos seus dados;</li>
+     <li>você entrega todo o material pedido no questionário;</li>
+     <li>você participa da sessão de entrega, com no máximo uma remarcação;</li>
+     <li>o pedido é feito por escrito em até 7 dias depois da sessão, mostrando item por item onde aquilo já estava na sua lista;</li>
+     <li>a sessão é gravada, com o seu ok no começo.</li>
+    </ul>
+   </details>
+   <details><summary>Posso parcelar?</summary><p>Pode, em até 12x no cartão, ou à vista.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="fecho escuro vinil">
+ <div class="wrap">
+  <h2>Pare de tentar no escuro em 2027</h2>
+  <p>Por isso eu abri 10 vagas no valor de lançamento. Elas são pra quem já tentou bastante e decidiu parar de tentar no escuro, de uma vez por todas, em 2027.</p>
+  <a class="btn claro" href="#oferta">Quero a minha vaga</a>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">Raíssa Lobo · Sócia da Artha · <a href="https://www.instagram.com/araissalobo/" rel="noopener">@araissalobo</a> · <a href="https://www.linkedin.com/in/araissalobo/" rel="noopener">LinkedIn</a></div>
+</footer>
+
+<div class="barra" id="barra" aria-hidden="true"><span><b>Dossiê Ponto Cego</b> · 10 vagas</span><a href="#oferta" tabindex="-1">Ver a oferta</a></div>
+
+<script>
+{
+const barra=document.getElementById('barra'),hero=document.querySelector('.hero'),oferta=document.getElementById('oferta');
+let vHero=true,vOferta=false;
+const atualiza=()=>barra.classList.toggle('on',!vHero&&!vOferta);
+if('IntersectionObserver' in window){
+ const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.target===hero)vHero=e.isIntersecting;else vOferta=e.isIntersecting});atualiza()},{threshold:0});
+ obs.observe(hero);obs.observe(oferta);
+}
+
+/* Rastreio (skill rastreio-checkout). Fonte única do link: window.CHECKOUT_URL.
+   Checkout do Dossiê na Hubla (oferta R$ 3.997) com o cupom PONTOCEGO já aplicado. */
+const BASE='https://pay.hub.la/kk8jdgSkTmYBQ8puoRHd?coupon=PONTOCEGO';
+const MAXLEN=120,KEY='raissa_primeiro_toque',TTL=2592e6;
+const norm=v=>String(v||'').trim().replace(/\s+/g,'-').replace(/^\|+|\|+$/g,'');
+let q;try{q=new URLSearchParams(location.search)}catch(e){q=new URLSearchParams('')}
+let sck=norm(q.get('sck'));
+if(!sck)sck=['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].map(k=>norm(q.get(k))).filter(Boolean).join('|');
+sck=sck.slice(0,MAXLEN).replace(/\|+$/,'');
+const repasse=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','gclid','fbclid','ttclid'];
+try{
+ if(sck)localStorage.setItem(KEY,JSON.stringify({v:sck,t:Date.now()}));
+ else{const sv=JSON.parse(localStorage.getItem(KEY)||'null');if(sv&&sv.v&&Date.now()-sv.t<TTL)sck=sv.v}
+}catch(e){}
+if(BASE){
+ let u;try{u=new URL(BASE)}catch(e){u=null}
+ if(u){if(sck)u.searchParams.set('sck',sck);repasse.forEach(k=>{const v=q.get(k);if(v)u.searchParams.set(k,v)});window.CHECKOUT_URL=u.toString();
+  document.querySelectorAll('a.cta').forEach(a=>{a.href=window.CHECKOUT_URL})}
+}
+}
+</script>
+</body>
+</html>
